@@ -1,0 +1,38 @@
+# false: the controller ignores the lidar and only follows the waypoints inside the map bounds.
+enabled: true
+
+# Rebuilt atomically from confirmed world-space tracks. The last complete field
+# remains active if scans stop.
+grid_resolution_m: 0.1
+grid_width_m: 10.0
+grid_height_m: 10.0
+maximum_distance_m: 3.0
+obstacle_inflation_radius_m: 0.01
+
+# A return must match an existing world-space track in this many consecutive
+# completed scans before it enters the SDF. Once confirmed, it remains for this
+# many completed scan updates in which it is not matched (the lidar gives 15
+# scans per second). Dropped/missing scans do not consume persistence.
+confirmation_updates: 1
+persistence_updates: 1      # more keeps thin, often-missed objects, but leaves trails behind moving cars
+association_distance_m: 0.05
+
+pose_history_s: 0.50
+# A scan ends up to 0.03 s after the newest state; poses that far ahead are extrapolated.
+maximum_extrapolation_s: 0.05
+
+# Cost per step = distance_weight * (influence_distance_m - clearance)^2; clearance of the footprint circles.
+# 3000 at 0.6 m: passing 0.3 m from an obstacle costs about as much as being 0.6 m off the line.
+distance_weight: 3000.0
+# distance_weight: 0.0
+influence_distance_m: 0.3   # 1.3 m lanes: the walls are always within 0.6 m
+# Exponential proximity scale and latch point. The latching penalty equals its
+# configured weight here, grows exponentially closer, and decays farther away.
+latch_threshold_m: 0.1
+# latching_weight: 0.0
+latching_weight: 50000.0
+
+# Car outline, represented conservatively by three circles.
+footprint_length_m: 0.57
+footprint_width_m: 0.30
+footprint_circles: 3

@@ -1,0 +1,9 @@
+== t1ab_i045_w10k_l015  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.5 overtake:growth_mps=0.10 obstacle:influence_distance_m=0.45 obstacle:distance_weight=10000 obstacle:latch_threshold_m=0.15
+TOTAL 36 runs: passed in 35, we_hit 38, hit_us 46, wall 3, passed_back 31, closest min 0.00 median 0.18, brake 1657, clean(pass, no hit/wall, >=0.15, not passed back) 15
+T1AB DONE
+2026年 12月 05日 星期六 15:58:47 EST
+Finished <<< f1tenth_mppi_overtake_cc_test [42.6s]
+-rwxrwxr-x 1 bryce bryce 144928 12月  5 15:59 overtake_drive
+-rwxrwxr-x 1 bryce bryce 113784 12月  5 15:59 tracker_replay
+BUILD DONE
+2026年 12月 05日 星期六 15:59:35 EST

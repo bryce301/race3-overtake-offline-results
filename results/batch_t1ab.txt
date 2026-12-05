@@ -1,0 +1,2 @@
+== t1ab_i045_w10k  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.5 overtake:growth_mps=0.10 obstacle:influence_distance_m=0.45 obstacle:distance_weight=10000
+TOTAL 36 runs: passed in 36, we_hit 44, hit_us 40, wall 2, passed_back 40, closest min 0.00 median 0.00, brake 1148, clean(pass, no hit/wall, >=0.15, not passed back) 12

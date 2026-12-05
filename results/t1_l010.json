@@ -1,0 +1,539 @@
+{
+ "base": "/home/bryce/roboracer_final/f1tenth_ws/final_project/test/mppi/overtake_cc/config_mppi_decides",
+ "set": [
+  "overtake:avoid_weight=100",
+  "overtake:avoid_distance_m=1.0",
+  "overtake:lateral_predict_s=0.5",
+  "overtake:growth_mps=0.10",
+  "obstacle:latch_threshold_m=0.10"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "runs": {
+  "L_t1_l010_empty_s0": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.24,
+    17.04,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.2,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 7.98
+  },
+  "L_t1_l010_p_s5_right_s0": {
+   "car": "syn:0.01 5 -0.75",
+   "dist": null,
+   "laps": [
+    18.24,
+    17.1,
+    17.08,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.98,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.09,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s9_line_s0": {
+   "car": "syn:0.01 9 0",
+   "dist": null,
+   "laps": [
+    18.26,
+    17.26,
+    17.18,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 100,
+   "not_car_s": 0.0,
+   "solve_ms": 7.98,
+   "passed": 5,
+   "we_hit": 4,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s9_left_s0": {
+   "car": "syn:0.01 9 0.3",
+   "dist": null,
+   "laps": [
+    18.22,
+    17.2,
+    17.1,
+    17.18
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 52,
+   "not_car_s": 0.0,
+   "solve_ms": 7.98,
+   "passed": 5,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s11_right_s0": {
+   "car": "syn:0.01 11.4 -0.3",
+   "dist": null,
+   "laps": [
+    18.24,
+    17.04,
+    17.06,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.16,
+   "brake": 4,
+   "not_car_s": 0.0,
+   "solve_ms": 7.97,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 1,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s17_left_s0": {
+   "car": "syn:0.01 17.1 0.3",
+   "dist": null,
+   "laps": [
+    18.26,
+    17.04,
+    17.02,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.97,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.25,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s40_left_s0": {
+   "car": "syn:0.01 39.6 0.3",
+   "dist": null,
+   "laps": [
+    19.0,
+    17.28,
+    17.08,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.14,
+   "brake": 16,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 4,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.09,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s49_right_s0": {
+   "car": "syn:0.01 48.6 -0.25",
+   "dist": null,
+   "laps": [
+    18.54,
+    17.46,
+    17.52,
+    17.2
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 6.79,
+   "passed": 4,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.12,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s60_line_s0": {
+   "car": "syn:0.01 60 0",
+   "dist": null,
+   "laps": [
+    18.14,
+    17.14,
+    17.26,
+    17.08
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 4,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_empty_s1": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.24,
+    17.04,
+    16.98
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93
+  },
+  "L_t1_l010_p_s5_right_s1": {
+   "car": "syn:0.01 5 -0.75",
+   "dist": null,
+   "laps": [
+    18.26,
+    17.12,
+    17.08,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.2,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 7.94,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.17,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s9_line_s1": {
+   "car": "syn:0.01 9 0",
+   "dist": null,
+   "laps": [
+    18.3,
+    17.18,
+    17.12,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 104,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 5,
+   "we_hit": 4,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s9_left_s1": {
+   "car": "syn:0.01 9 0.3",
+   "dist": null,
+   "laps": [
+    18.26,
+    17.1,
+    17.14,
+    17.14
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 39,
+   "not_car_s": 0.0,
+   "solve_ms": 7.92,
+   "passed": 5,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s11_right_s1": {
+   "car": "syn:0.01 11.4 -0.3",
+   "dist": null,
+   "laps": [
+    18.52,
+    17.02,
+    17.0,
+    16.94
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.15,
+   "brake": 4,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.06,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s17_left_s1": {
+   "car": "syn:0.01 17.1 0.3",
+   "dist": null,
+   "laps": [
+    18.18,
+    17.06,
+    17.02,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.98,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.23,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s40_left_s1": {
+   "car": "syn:0.01 39.6 0.3",
+   "dist": null,
+   "laps": [
+    19.02,
+    18.52,
+    17.1,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.16,
+   "brake": 38,
+   "not_car_s": 0.0,
+   "solve_ms": 7.97,
+   "passed": 4,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.09,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s49_right_s1": {
+   "car": "syn:0.01 48.6 -0.25",
+   "dist": null,
+   "laps": [
+    18.48,
+    17.48,
+    17.56,
+    17.16
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.98,
+   "passed": 4,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.12,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s60_line_s1": {
+   "car": "syn:0.01 60 0",
+   "dist": null,
+   "laps": [
+    18.18,
+    17.1,
+    17.3,
+    18.26
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.06,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 7.98,
+   "passed": 4,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.03,
+   "passed_back": 0
+  },
+  "L_t1_l010_empty_s2": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.18,
+    17.04,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.17
+  },
+  "L_t1_l010_p_s5_right_s2": {
+   "car": "syn:0.01 5 -0.75",
+   "dist": null,
+   "laps": [
+    18.34,
+    17.0,
+    17.02,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 7.97,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.13,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s9_line_s2": {
+   "car": "syn:0.01 9 0",
+   "dist": null,
+   "laps": [
+    18.2,
+    17.6,
+    17.12,
+    17.12
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 96,
+   "not_car_s": 0.0,
+   "solve_ms": 6.6,
+   "passed": 5,
+   "we_hit": 4,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s9_left_s2": {
+   "car": "syn:0.01 9 0.3",
+   "dist": null,
+   "laps": [
+    18.32,
+    17.16,
+    17.14,
+    17.1
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 53,
+   "not_car_s": 0.0,
+   "solve_ms": 7.96,
+   "passed": 5,
+   "we_hit": 2,
+   "hit_us": 1,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s11_right_s2": {
+   "car": "syn:0.01 11.4 -0.3",
+   "dist": null,
+   "laps": [
+    18.26,
+    17.04,
+    17.06,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.15,
+   "brake": 9,
+   "not_car_s": 0.0,
+   "solve_ms": 7.97,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 1,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s17_left_s2": {
+   "car": "syn:0.01 17.1 0.3",
+   "dist": null,
+   "laps": [
+    18.28,
+    17.06,
+    17.0,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.98,
+   "passed": 5,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.23,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s40_left_s2": {
+   "car": "syn:0.01 39.6 0.3",
+   "dist": null,
+   "laps": [
+    19.02,
+    17.14,
+    17.16,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.13,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 7.84,
+   "passed": 4,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.1,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s49_right_s2": {
+   "car": "syn:0.01 48.6 -0.25",
+   "dist": null,
+   "laps": [
+    18.48,
+    17.46,
+    17.52,
+    17.2
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 3.88,
+   "passed": 4,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.14,
+   "passed_back": 0
+  },
+  "L_t1_l010_p_s60_line_s2": {
+   "car": "syn:0.01 60 0",
+   "dist": null,
+   "laps": [
+    18.28,
+    17.16,
+    17.26,
+    17.08
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 3,
+   "not_car_s": 0.0,
+   "solve_ms": 1.8,
+   "passed": 4,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.01,
+   "passed_back": 0
+  }
+ }
+}
