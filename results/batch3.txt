@@ -10,3 +10,6 @@ EMPTY: lap times [[17.16, 17.2], [17.1, 17.12], [17.14, 17.18]], wall 0, not-a-c
 == e5b_cw120k_cb0.40  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.5 overtake:growth_mps=0.10 weights:crash.weight=120000 weights:crash.buffer=0.40
 TOTAL 36 runs: passed in 36, we_hit 6, hit_us 32, wall 3, passed_back 3, closest min 0.00 median 0.08, brake 293, clean(pass, no hit/wall, >=0.15, not passed back) 7
 EMPTY: lap times [[17.14, 17.12], [17.18, 17.18], [17.16, 17.14]], wall 0, not-a-car 0.0 s
+== e6_e3best  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.5 overtake:growth_mps=0.10
+TOTAL 27 runs: passed in 27, we_hit 32, hit_us 89, wall 0, passed_back 0, closest min 0.00 median 0.00, brake 1006, clean(pass, no hit/wall, >=0.15, not passed back) 4
+BATCH DONE
