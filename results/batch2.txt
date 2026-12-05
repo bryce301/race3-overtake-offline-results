@@ -7,3 +7,27 @@ EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-c
 == e2_nls0.1  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:near_lateral_scale=0.1
 TOTAL 36 runs: passed in 36, we_hit 22, hit_us 24, wall 2, passed_back 2, closest min 0.00 median 0.08, brake 464, clean(pass, no hit/wall, >=0.15, not passed back) 12
 EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
+== e3_lp0.3_g0.05  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.3 overtake:growth_mps=0.05
+TOTAL 36 runs: passed in 36, we_hit 15, hit_us 20, wall 7, passed_back 3, closest min 0.00 median 0.03, brake 567, clean(pass, no hit/wall, >=0.15, not passed back) 7
+EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
+== e3_lp0.3_g0.10  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.3 overtake:growth_mps=0.10
+TOTAL 36 runs: passed in 36, we_hit 13, hit_us 22, wall 3, passed_back 4, closest min 0.00 median 0.07, brake 501, clean(pass, no hit/wall, >=0.15, not passed back) 13
+EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
+== e3_lp0.5_g0  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.5 overtake:growth_mps=0
+TOTAL 36 runs: passed in 36, we_hit 29, hit_us 16, wall 2, passed_back 2, closest min 0.00 median 0.00, brake 639, clean(pass, no hit/wall, >=0.15, not passed back) 4
+EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
+== e3_lp0.5_g0.05  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.5 overtake:growth_mps=0.05
+TOTAL 36 runs: passed in 36, we_hit 21, hit_us 13, wall 4, passed_back 4, closest min 0.00 median 0.04, brake 468, clean(pass, no hit/wall, >=0.15, not passed back) 8
+EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
+== e3_lp0.5_g0.10  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=0.5 overtake:growth_mps=0.10
+TOTAL 36 runs: passed in 36, we_hit 10, hit_us 16, wall 1, passed_back 2, closest min 0.00 median 0.07, brake 350, clean(pass, no hit/wall, >=0.15, not passed back) 12
+EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
+== e3_lp1.0_g0  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=1.0 overtake:growth_mps=0
+TOTAL 36 runs: passed in 36, we_hit 39, hit_us 15, wall 5, passed_back 3, closest min 0.00 median 0.00, brake 813, clean(pass, no hit/wall, >=0.15, not passed back) 6
+EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
+== e3_lp1.0_g0.05  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=1.0 overtake:growth_mps=0.05
+TOTAL 36 runs: passed in 36, we_hit 24, hit_us 17, wall 6, passed_back 1, closest min 0.00 median 0.00, brake 680, clean(pass, no hit/wall, >=0.15, not passed back) 6
+EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
+== e3_lp1.0_g0.10  overtake:avoid_weight=100 overtake:avoid_distance_m=1.0 overtake:lateral_predict_s=1.0 overtake:growth_mps=0.10
+TOTAL 36 runs: passed in 36, we_hit 20, hit_us 21, wall 7, passed_back 3, closest min 0.00 median 0.01, brake 389, clean(pass, no hit/wall, >=0.15, not passed back) 7
+EMPTY: lap times [[17.04, 17.1], [17.14, 17.04], [17.0, 17.02]], wall 0, not-a-car 0.0 s
