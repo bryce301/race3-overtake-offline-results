@@ -1,0 +1,42 @@
+reference_tracking:
+  yaw_rate: 0.0
+  speed: 0.0
+  sideslip: 200
+  driven_wheel_speed: 0.0
+  lateral_deviation: 200.0
+  relative_heading: 1.0
+  path_evolution: 5.0
+velocity_profile:
+  weight: 5.0
+  over_weight: 20.0
+progress:
+  weight: 1000
+boundary:
+  weight: 1000.0
+  margin: 0.2
+crash:
+  weight: 60000.0
+  discount: 0.9
+  buffer: 0.35
+sideslip_limit:
+  weight: 0
+  max_slip: 1.5
+  kill_weight: 40000.0
+lateral_damping:
+  weight: 1.0
+  decay_rate: 0.2
+wheel_slip:
+  weight: 0.0
+  band: 0.2
+control_effort:
+  steering_angle_rad: 0.0001922
+  motor_current_a: 5.0e-07
+control_smoothness:
+  steering_angle_rad: 192.2
+  motor_current_a: 5.0e-05
+longitudinal_acceleration:
+  acceleration_weight: 0.2
+  deceleration_weight: 0.2
+control_rate:
+  steering_velocity_radps: 4.23
+  motor_current_rate_aps: 0.0005

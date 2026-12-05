@@ -1,0 +1,13 @@
+== s_all5_w200  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_slip_all5.csv weights:reference_tracking.sideslip=200 weights:sideslip_limit.weight=0
+EMPTY: lap times [[17.0, 17.04, 17.02], [17.04, 17.08, 17.06], [17.06, 17.08, 17.02]], wall 0, not-a-car 0.0 s
+== s_all10_w200  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_slip_all10.csv weights:reference_tracking.sideslip=200 weights:sideslip_limit.weight=0
+EMPTY: lap times [[17.04, 17.08, 17.04], [16.96, 17.04, 17.0], [17.0, 17.06, 17.02]], wall 0, not-a-car 0.0 s
+== s_all15_w200  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_slip_all15.csv weights:reference_tracking.sideslip=200 weights:sideslip_limit.weight=0
+EMPTY: lap times [[17.06, 17.0, 16.98], [17.0, 17.0, 16.98], [17.0, 17.04, 16.96]], wall 0, not-a-car 0.0 s
+== s_all20_w200  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_slip_all20.csv weights:reference_tracking.sideslip=200 weights:sideslip_limit.weight=0
+EMPTY: lap times [[16.98, 17.06, 16.96], [16.96, 16.94, 17.02], [16.98, 16.96, 17.0]], wall 0, not-a-car 0.0 s
+== s_all10_w1000  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_slip_all10.csv weights:reference_tracking.sideslip=1000 weights:sideslip_limit.weight=0
+EMPTY: lap times [[17.1, 17.06, 17.08], [17.14, 17.14, 17.12], [17.04, 17.12, 17.12]], wall 0, not-a-car 0.0 s
+== s_all20_w1000  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_slip_all20.csv weights:reference_tracking.sideslip=1000 weights:sideslip_limit.weight=0
+EMPTY: lap times [[], [], [18.48, 18.44]], wall 0, not-a-car 0.0 s
+SLIP DONE

@@ -1,0 +1,60 @@
+{
+ "base": "/home/bryce/roboracer_final/f1tenth_ws/final_project/test/mppi/overtake_cc/config_mppi_decides",
+ "set": [
+  "mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_slip_all15.csv",
+  "weights:reference_tracking.sideslip=200",
+  "weights:sideslip_limit.weight=0"
+ ],
+ "seeds": [
+  3,
+  4,
+  5
+ ],
+ "runs": {
+  "L_s_all15_w200_more_empty_s3": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.22,
+    17.1,
+    17.04,
+    17.0
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.2,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 3.72
+  },
+  "L_s_all15_w200_more_empty_s4": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.2,
+    17.0,
+    17.04,
+    16.98
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 3.72
+  },
+  "L_s_all15_w200_more_empty_s5": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.24,
+    16.98,
+    17.06,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 3.71
+  }
+ }
+}

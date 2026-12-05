@@ -19,7 +19,7 @@ cat >> $R/README.md <<'MD'
 
 位姿文件（`runs/*.poses`）太大，没有上传。所有源码和模拟器都是 Jetson 上的原样，没有改动。
 MD
-cp $S/L_results/*.json $S/L_results/batch*.txt $S/L_results/t*_table.md $R/results/ 2>/dev/null || true
+cp $S/L_results/*.json $S/L_results/batch*.txt $S/L_results/*_table.md $R/results/ 2>/dev/null || true
 rsync -a --delete $S/L_cfg/ $R/configs/
 cp $S/L_*.py $S/L_batch*.sh $S/L_publish.sh $S/L_code_before_T2.tar.gz $S/jobs_static.txt $S/jobs_t2.txt $R/tools/
 for j in $S/L_results/*.json; do t=$(basename $j .json); f=$R/logs/$t.tar.gz

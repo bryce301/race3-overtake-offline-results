@@ -61,7 +61,7 @@ def one(tag, seed):
 print('| 变体 | 圈速 s | s 42–56 用时 s | 弯 6：偏离 m / 最低 m/s / 侧偏° / 打满 | 弯 7 | 弯 8 | 出弯 s 55–60：偏离最大 / rms m / 侧偏° | 擦墙 | 甩尾 |')
 print('|---|---:|---:|---|---|---|---|---:|---:|')
 for tag in sys.argv[1:]:
-    rs = [r for sd in (0, 1, 2) if (S / 'runs' / f'L_{tag}_empty_s{sd}.poses').exists() and (r := one(tag, sd))]
+    rs = [r for sd in range(10) if (S / 'runs' / f'L_{tag}_empty_s{sd}.poses').exists() and (r := one(tag, sd))]
     if not rs: print(f'| {tag} | — |'); continue
     lap = [x for r in rs for x in r['lap']]; seg = [x for r in rs for x in r['seg']]
     cell = lambda c: '{:.2f} / {:.1f} / {:.0f} / {:.0%}'.format(max(r[c][0] for r in rs), min(r[c][1] for r in rs), max(r[c][2] for r in rs), np.mean([r[c][3] for r in rs]))
