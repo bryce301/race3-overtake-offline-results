@@ -1,7 +1,7 @@
 # Race 3 超车：本机（x86）离线测试记录
 
 对应 `f1tenth_ws/超车测试说明与计划.md`（2026-12-05 13:58 版）第 5 节的第二部分：绕车参数 E0–E8。
-给 Jetson 上的 cc 和之后接手的人看。最后更新：2026-12-05 14:50（E3 完成）。
+给 Jetson 上的 cc 和之后接手的人看。最后更新：2026-12-05 14:42（E3 完成）。
 
 ## 1. 结论（到目前为止）
 
@@ -201,7 +201,7 @@ python3 L_run.py TAG [--base 配置目录] [--set 文件:键=值 ...] [--cars A 
 | 14:00–14:02 | 从 Jetson 同步更新后的计划（17.2 KB 版）、两个 yaml（`config_race3_overtake_cc_test/overtake.yaml`、`config_off/overtake.yaml`）、`bag_look.py`、`waypoints/race3_fast_cc_v4_trial.csv`，以及实车录制 `data/overtake_cc_test_20261205_133129`（117 MB）。源码没有变化，不用重新编译 | — |
 | 14:03 起 | `L_batch2.sh`：E2、E3、E5、E6 | `L_results/batch2.txt` 和各组的 `.json` |
 | 14:03–14:13 | E2：3 组 × 39 次（含空赛道） | `L_results/e2_nls*.json`，`runs/L_e2_*` |
-| 14:13–14:50 | E3：8 组 × 39 次（含空赛道） | `L_results/e3_lp*_g*.json`，`runs/L_e3_*` |
+| 14:13–14:42 | E3：8 组 × 39 次（含空赛道） | `L_results/e3_lp*_g*.json`，`runs/L_e3_*` |
 
 ## 6. 这个仓库里的文件
 
