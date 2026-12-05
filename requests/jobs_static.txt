@@ -1,0 +1,8 @@
+p_s5_right on 0.01 5 -0.75
+p_s9_line on 0.01 9 0
+p_s9_left on 0.01 9 0.3
+p_s11_right on 0.01 11.4 -0.3
+p_s17_left on 0.01 17.1 0.3
+p_s40_left on 0.01 39.6 0.3
+p_s49_right on 0.01 48.6 -0.25
+p_s60_line on 0.01 60 0
