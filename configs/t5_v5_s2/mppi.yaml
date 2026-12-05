@@ -1,0 +1,65 @@
+# cc OVERTAKE TEST VERSION: copy of f1tenth_mppi/config_race3_fast_cc_v3/mppi.yaml (2026-12-04); the new part is overtake.yaml.
+# RACE3 FAST, cc VERSION 1 (start_mppi_race3_fast_cc_v1.sh, 2026-12-02): minimum-curvature line + race3 floor model.
+# Relaxing the corner and braking speed caps gained at most 0.1-0.3 s per lap but touched the walls, so the caps stay.
+# MPPI chooses the speed itself (progress reward); the waypoint speed is only a cap. Simulation (initial model): 16.9 s laps,
+# no wall contact. Needs the estimator on race3_map (11.29codex/maps/race3_map.yaml).
+# MPPI solver settings. Paths are absolute or relative to this directory.
+
+# Vehicle model exported by the training code (out/dynamics_model.json). The file shipped here is the
+# v3 training result (2026-11-26): measured servo gain, fitted parameters, 32x32 residual.
+# It also fixes the integration step, and dt below must equal the interval the residual was trained for.
+dynamics_model: /home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/config/dynamics_model_finalrace.json   # finalrace model = race3 v2 (13 recordings, up to 6.8 m/s) WITH residual: unbiased speed on real straights above 6 m/s; the classical part alone overestimates it by 0.5 m/s per second (12-02)
+# Waypoints "x,y,yaw,speed" in the map frame. config/waypoints.csv is a map-free example used by the tests.
+raceline_path: "/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_trial.csv"
+projection_window_m: 5.0   # the top hairpins fold the line back within 2 m of itself
+
+num_samples: 4001
+horizon: 15   # 1.5 s: least straight weave in simulation; 2 s is 0.25 s/lap faster there but weaves more. dt must stay 0.1 with the residual
+dt: 0.1
+solve_rate_hz: 100.0
+control_publish_rate_hz: 50.0  # publish only the newest completed solution
+maximum_solution_age_s: 0.4    # zero disables the stale-command guard
+info_log_rate_hz: 10.0
+visualization_rate_hz: 10.0
+cost_terms_rate_hz: 10.0       # per-term cost decomposition, debug output
+num_rollouts: 15               # number of best-weighted sampled rollouts to draw
+# frenet integrates (e, dphi, s) against the raceline curvature; cartesian integrates
+# (east, north, yaw) and reprojects each state onto the raceline for the cost.
+frame: frenet
+lambda: 200.0
+seed: 2
+
+# Largest sideslip the body model and sideslip costs may see.
+maximum_model_sideslip_rad: 1.5
+
+# Motor current: positive drives, negative brakes.
+sigma:
+  steering_angle_rad: 0.144
+  motor_current_a: 10.0
+
+control_bounds:
+  min: {steering_angle_rad: -0.41, motor_current_a: -30.0}
+  max: {steering_angle_rad:  0.31, motor_current_a: 50.0}   # full servo range: the hairpins need it
+
+noise_smoothing_window: 7
+control_delay_steps: 1         # the first command of a solve is already on its way to the actuators
+control_cost_gamma: 0.5
+special_samples: true
+use_reference_controls: false
+expected_trajectory: true
+# Only obstacle latches in these first predicted steps count as "every sample is blocked".
+obstacle_latch_brake_steps: 4
+
+adaptation:
+  adaptive_lambda: true
+  ess_fraction_min: 0.002
+  ess_fraction_max: 0.05
+  lambda_min: 20
+  lambda_max: 10000.0
+  adaptive_sigma: true
+  sigma_alpha: 0.1
+  sigma_scale_min: 0.5
+  sigma_scale_max: 2.0
+  speed_scaled_steering: true
+  steering_reference_speed_mps: 5.0
+  steering_minimum_scale: 0.2

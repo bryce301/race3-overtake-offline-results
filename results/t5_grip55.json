@@ -1,0 +1,58 @@
+{
+ "base": "/home/bryce/roboracer_final/f1tenth_ws/final_project/test/mppi/overtake_cc/config_mppi_decides",
+ "set": [
+  "mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v6_grip_lat55.csv"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "runs": {
+  "L_t5_grip55_empty_s0": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.14,
+    17.04,
+    16.96,
+    17.18
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.15,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 3.74
+  },
+  "L_t5_grip55_empty_s1": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.14,
+    16.96,
+    17.18,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 3.74
+  },
+  "L_t5_grip55_empty_s2": {
+   "car": "empty",
+   "dist": null,
+   "laps": [
+    18.12,
+    17.02,
+    17.3,
+    17.22
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 3.74
+  }
+ }
+}

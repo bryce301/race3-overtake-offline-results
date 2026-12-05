@@ -1,0 +1,2 @@
+== t5_d15_w1000  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v6_drift15.csv weights:reference_tracking.sideslip=1000 weights:sideslip_limit.weight=0
+EMPTY: lap times [[17.2, 17.16, 17.2], [17.18, 17.18, 17.14], [17.18, 17.1, 17.14]], wall 0, not-a-car 0.0 s

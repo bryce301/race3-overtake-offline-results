@@ -1,0 +1,16 @@
+== t5_d15_w200  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v6_drift15.csv weights:reference_tracking.sideslip=200 weights:sideslip_limit.weight=0
+EMPTY: lap times [[16.98, 17.04, 16.98], [17.04, 17.04, 16.98], [17.0, 17.04, 17.04]], wall 0, not-a-car 0.0 s
+== t5_d30_w200  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v6_drift30.csv weights:reference_tracking.sideslip=200 weights:sideslip_limit.weight=0
+EMPTY: lap times [[17.12, 16.98, 17.04], [17.02, 17.06, 17.06], [17.14, 17.08, 17.04]], wall 0, not-a-car 0.0 s
+== t5_d30_w1000  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v6_drift30.csv weights:reference_tracking.sideslip=1000 weights:sideslip_limit.weight=0
+EMPTY: lap times [[17.46, 17.4, 17.54], [17.4, 17.4, 17.42], [17.36, 17.38, 17.4]], wall 0, not-a-car 0.0 s
+== t5_d45_w1000  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v6_drift45.csv weights:reference_tracking.sideslip=1000 weights:sideslip_limit.weight=0
+EMPTY: lap times [[], [], []], wall 0, not-a-car 0.0 s
+== t5_v5  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v5_trial.csv
+EMPTY: lap times [[17.04, 17.2, 16.98], [17.32, 17.3, 16.96], [17.0, 17.2, 16.98]], wall 0, not-a-car 0.0 s
+== t5_grip55  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v6_grip_lat55.csv
+EMPTY: lap times [[17.04, 16.96, 17.18], [16.96, 17.18, 17.06], [17.02, 17.3, 17.22]], wall 0, not-a-car 0.0 s
+== t5_grip55_free  mppi:raceline_path=/home/nvidia/f1tenth_ws/final_project/f1tenth_mppi_overtake_cc_test/waypoints/race3_fast_cc_v6_grip_lat55.csv weights:sideslip_limit.weight=0
+EMPTY: lap times [[17.22, 16.98, 17.12], [17.08, 17.2, 17.26], [17.28, 17.26, 17.2]], wall 0, not-a-car 0.0 s
+T5 DONE
+2026年 12月 05日 星期六 16:08:23 EST
