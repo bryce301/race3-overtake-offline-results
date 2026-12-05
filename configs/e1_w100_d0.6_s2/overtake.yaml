@@ -1,0 +1,58 @@
+# cc OVERTAKE TEST VERSION (2026-12-04) - not the race3 race configuration (that is f1tenth_mppi/config_race3_fast_cc_v3).
+# mppi.yaml and weights.yaml here are those of config_race3_fast_cc_v4_trial (the 17 s sim setup), obstacle.yaml is
+# the one of config_race3_fast_cc_v3; this file is what is new.
+# enabled: false gives the plain race3 behaviour (another car = a standing obstacle in the lidar field).
+enabled: true
+
+# --- Finding the other car in the lidar scan -------------------------------------------------------------------
+wall_margin_m: 0.20     # lidar points this close to an occupied map cell are wall; the rest inside the track is a car
+range_m: 8.0            # looked for up to this far ahead along the line
+min_points: 3           # lidar points needed on it
+confirm_scans: 8        # scans before it is trusted, 0.2 s at 40 Hz; until then it is a standing obstacle as before
+lost_s: 0.8             # forgotten after this long without points (hidden behind a wall: it is taken to drive on)
+position_gain: 0.5      # alpha-beta filter on its position along the line ...
+speed_gain: 0.15        # ... and its speed
+lateral_speed_gain: 0.05  # the same for its speed across the line
+length_m: 0.57          # assumed outline of the other car
+width_m: 0.30
+box_size_m: 0.12        # what the lidar sees of it: the Race 3 tail box in its middle ...
+box_rear_m: 0.08        # ... whose rear face is this far ahead of the car's rear end
+
+# --- Where the rollouts expect it ---------------------------------------------------------------------------------
+lateral_predict_s: 0.3  # it keeps moving across the line at its present rate for this long, then holds
+growth_mps: 0.0        # its 0.57 x 0.30 m outline grows by this per second of prediction, on every side
+avoid_distance_m: 0.6
+avoid_weight: 100
+near_lateral_scale: 0.25   # the weight on our distance from the line is multiplied by this while a car is tracked
+
+# --- Following (everywhere outside a pass), bumper to bumper. spare = gap - follow_gap_m - follow_headway_s x its speed.
+#     Speed cap with spare room: sqrt(its speed^2 + 2 x follow_decel_mps2 x spare), what braking can still take down
+#     to its speed; too close: its speed + follow_gain_per_s x spare. A car ahead is followed wherever it is across
+#     the track, except while a pass is on. -----
+follow_within_m: -1     # only a car that comes this near our own place across the line is followed; one further to the side is just an obstacle
+follow_gap_m: 0.5       # at standstill
+follow_headway_s: 0.12  # plus this much time behind it: 0.65 m at 1.2 m/s, 1.2 m at 6 m/s
+follow_decel_mps2: 5.0
+follow_gain_per_s: 1.0
+
+# --- Passing ------------------------------------------------------------------------------------------------
+# A pass starts when we are clearly faster, it would be finished inside the zone, and the track leaves room (the
+# wanted side gap to start, the smallest one to carry on) beside
+# the car over the whole stretch the pass needs. It is checked again all the time: if it stops working out while
+# our nose is not yet past its nose, we stay beside it, drop back behind it and follow again.
+# pass_zones: [start, end] arc length along the line in metres; a zone may run across the start of the line
+# (start > end); [] = anywhere. race3_fast_cc_v4_trial: the long straight runs from the last hairpin's exit at s = 55
+# over the start of the line to the braking point of corner 1 at s = 11. Passing anywhere ([]) hit cars that drive
+# another line in simulation: beside them at the turn-in of corner 1 (s 12.5-15.5), and in the open area (s 24-31).
+pass_zones: []
+pass_standing_mps: 0.5     # a car slower than this for pass_steady_s is standing: it is passed anywhere, zone or not
+pass_closing_mps: 99      # expected speed advantage needed to start (a quarter of it to carry on)
+pass_max_lateral_mps: 0.8  # coming over to a side faster than this closes that side (a car that just drives another line: about 0.2-0.5) ...
+pass_steady_s: 1.0         # ... a pass starts on a side it has not come over to for this long, and is given up if it comes over
+pass_lead_s: 2.0           # the move to the side starts this long before reaching it
+pass_side_gap_m: 0.25      # gap between the two car sides that must fit for a pass to start
+pass_wide_gap_m: 0.8       # gap we then keep where the track is wide enough (time to react if it comes over)
+pass_min_side_gap_m: 0.10  # no pass where the track leaves less than this (with the crash buffer kept to the wall)
+pass_clear_m: 1.0          # back to the line when our rear is this far ahead of its front
+pass_stall_s: 1.0          # a pass is given up after this long without actually gaining on the car
+pass_retry_s: 2.0          # wait after a pass that was given up

@@ -1,0 +1,58 @@
+reference_tracking:
+  yaw_rate: 0.0
+  speed: 0.0
+  sideslip: 0.0
+  driven_wheel_speed: 0.0
+  lateral_deviation: 200.0
+  relative_heading: 1.0
+  path_evolution: 5.0
+
+velocity_profile: 
+  weight: 5.0
+  over_weight: 20.0   # the waypoint speed is a cap (7 m/s on the straight)
+
+progress: 
+  weight: 1000   # v3: 30. v4 trial: the main gain (18.2 to 17.2 s in sim)
+
+boundary: 
+  weight: 1000.0
+  margin: 0.2
+
+crash: 
+  weight: 60000.0
+  # weight: 600.0
+  discount: 0.9
+  buffer: 0.35   # the bounds are wall distances of the centre of gravity; the car is 0.30 m wide
+
+sideslip_limit: 
+  weight: 20.0   # slides allowed
+  max_slip: 1.5
+  kill_weight: 40000.0
+
+lateral_damping: 
+  weight: 1.0
+  decay_rate: 0.2
+
+wheel_slip: 
+  weight: 0.0   # v3: 2000. v4 trial: off; if the wheels spin on the real floor put 2000 back (about 0.2 s)
+  band: 0.2
+
+# Current weights are the former wheel-torque weights divided by (45 A per N m)^2.
+control_effort:
+  steering_angle_rad: 0.0001922
+  motor_current_a: 5.0e-7
+
+control_smoothness:
+  steering_angle_rad: 192.2
+  motor_current_a: 5.0e-5
+
+# Penalize predicted longitudinal acceleration asymmetrically. Values are
+# derived from consecutive speed states with the configured MPPI dt.
+longitudinal_acceleration:
+  acceleration_weight: 0.2   # v3: 1.0
+  deceleration_weight: 0.2   # v3: 1.0
+
+# Command-rate penalties, including the step from the last published command to the first candidate.
+control_rate:
+  steering_velocity_radps: 4.23
+  motor_current_rate_aps: 0.0005

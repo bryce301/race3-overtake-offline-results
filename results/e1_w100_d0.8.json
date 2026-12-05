@@ -1,0 +1,734 @@
+{
+ "base": "/home/bryce/roboracer_final/f1tenth_ws/final_project/test/mppi/overtake_cc/config_mppi_decides",
+ "set": [
+  "overtake:avoid_weight=100",
+  "overtake:avoid_distance_m=0.8"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "runs": {
+  "L_e1_w100_d0.8_A2_s0": {
+   "car": "A",
+   "dist": 2,
+   "laps": [
+    19.02,
+    17.3,
+    17.08,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.1,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A4_s0": {
+   "car": "A",
+   "dist": 4,
+   "laps": [
+    18.7,
+    17.04,
+    17.0,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.94,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.11,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A6_s0": {
+   "car": "A",
+   "dist": 6,
+   "laps": [
+    18.58,
+    17.06,
+    17.0,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.94,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 3,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A9_s0": {
+   "car": "A",
+   "dist": 9,
+   "laps": [
+    18.54,
+    17.06,
+    17.08,
+    17.1
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 24,
+   "not_car_s": 0.0,
+   "solve_ms": 7.94,
+   "passed": 1,
+   "we_hit": 3,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A12_s0": {
+   "car": "A",
+   "dist": 12,
+   "laps": [
+    18.14,
+    17.0,
+    17.02,
+    17.0
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.16,
+   "brake": 3,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 1,
+   "we_hit": 2,
+   "hit_us": 2,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A16_s0": {
+   "car": "A",
+   "dist": 16,
+   "laps": [
+    18.34,
+    17.02,
+    17.12,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.3,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B2_s0": {
+   "car": "B",
+   "dist": 2,
+   "laps": [
+    18.36,
+    17.0,
+    17.04,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 2.56,
+   "passed": 2,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.25,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B4_s0": {
+   "car": "B",
+   "dist": 4,
+   "laps": [
+    18.66,
+    16.98,
+    16.98,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 3,
+   "not_car_s": 0.0,
+   "solve_ms": 6.61,
+   "passed": 2,
+   "we_hit": 1,
+   "hit_us": 2,
+   "closest": 0.0,
+   "passed_back": 1
+  },
+  "L_e1_w100_d0.8_B6_s0": {
+   "car": "B",
+   "dist": 6,
+   "laps": [
+    20.2,
+    17.14,
+    17.06,
+    17.0
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 59,
+   "not_car_s": 0.0,
+   "solve_ms": 7.94,
+   "passed": 1,
+   "we_hit": 2,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B9_s0": {
+   "car": "B",
+   "dist": 9,
+   "laps": [
+    19.14,
+    17.14,
+    17.06,
+    17.08
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 29,
+   "not_car_s": 0.0,
+   "solve_ms": 7.95,
+   "passed": 1,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.01,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B12_s0": {
+   "car": "B",
+   "dist": 12,
+   "laps": [
+    18.48,
+    17.36,
+    17.06,
+    17.04
+   ],
+   "wall_contacts": 1,
+   "wall_closest": 0.0,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 7.96,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.16,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B16_s0": {
+   "car": "B",
+   "dist": 16,
+   "laps": [
+    18.2,
+    17.16,
+    17.04,
+    17.1
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.06,
+   "brake": 13,
+   "not_car_s": 0.0,
+   "solve_ms": 7.97,
+   "passed": 1,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A2_s1": {
+   "car": "A",
+   "dist": 2,
+   "laps": [
+    19.06,
+    17.02,
+    17.04,
+    16.96
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 3.86,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.11,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A4_s1": {
+   "car": "A",
+   "dist": 4,
+   "laps": [
+    18.72,
+    17.02,
+    16.94,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 6.53,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.1,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A6_s1": {
+   "car": "A",
+   "dist": 6,
+   "laps": [
+    18.56,
+    16.98,
+    17.22,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 2,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A9_s1": {
+   "car": "A",
+   "dist": 9,
+   "laps": [
+    18.64,
+    17.06,
+    17.06,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 29,
+   "not_car_s": 0.0,
+   "solve_ms": 7.92,
+   "passed": 1,
+   "we_hit": 4,
+   "hit_us": 1,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A12_s1": {
+   "car": "A",
+   "dist": 12,
+   "laps": [
+    18.58,
+    17.16,
+    17.02,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 30,
+   "not_car_s": 0.0,
+   "solve_ms": 7.9,
+   "passed": 1,
+   "we_hit": 2,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A16_s1": {
+   "car": "A",
+   "dist": 16,
+   "laps": [
+    18.34,
+    17.08,
+    17.04,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 7.9,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.2,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B2_s1": {
+   "car": "B",
+   "dist": 2,
+   "laps": [
+    18.44,
+    17.12,
+    17.04,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 1.4,
+   "passed": 2,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.19,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B4_s1": {
+   "car": "B",
+   "dist": 4,
+   "laps": [
+    18.7,
+    16.98,
+    17.04,
+    17.08
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 7,
+   "not_car_s": 0.0,
+   "solve_ms": 6.57,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.07,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B6_s1": {
+   "car": "B",
+   "dist": 6,
+   "laps": [
+    20.14,
+    17.2,
+    17.08,
+    17.12
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 43,
+   "not_car_s": 0.0,
+   "solve_ms": 6.59,
+   "passed": 1,
+   "we_hit": 2,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B9_s1": {
+   "car": "B",
+   "dist": 9,
+   "laps": [
+    19.0,
+    17.16,
+    16.98,
+    17.06
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 33,
+   "not_car_s": 0.0,
+   "solve_ms": 7.91,
+   "passed": 1,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B12_s1": {
+   "car": "B",
+   "dist": 12,
+   "laps": [
+    18.46,
+    17.1,
+    17.08,
+    16.96
+   ],
+   "wall_contacts": 1,
+   "wall_closest": 0.0,
+   "brake": 3,
+   "not_car_s": 0.0,
+   "solve_ms": 7.91,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.14,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B16_s1": {
+   "car": "B",
+   "dist": 16,
+   "laps": [
+    18.24,
+    17.56,
+    17.06,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.04,
+   "brake": 12,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 1,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A2_s2": {
+   "car": "A",
+   "dist": 2,
+   "laps": [
+    19.0,
+    17.06,
+    17.04,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 1,
+   "not_car_s": 0.0,
+   "solve_ms": 6.49,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.11,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A4_s2": {
+   "car": "A",
+   "dist": 4,
+   "laps": [
+    18.64,
+    17.1,
+    17.16,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 3.86,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.12,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A6_s2": {
+   "car": "A",
+   "dist": 6,
+   "laps": [
+    18.52,
+    17.04,
+    17.06,
+    17.08
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.89,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 3,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A9_s2": {
+   "car": "A",
+   "dist": 9,
+   "laps": [
+    18.56,
+    17.04,
+    17.02,
+    17.0
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 22,
+   "not_car_s": 0.0,
+   "solve_ms": 7.95,
+   "passed": 1,
+   "we_hit": 3,
+   "hit_us": 1,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A12_s2": {
+   "car": "A",
+   "dist": 12,
+   "laps": [
+    18.1,
+    17.08,
+    16.96,
+    16.96
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.17,
+   "brake": 4,
+   "not_car_s": 0.0,
+   "solve_ms": 7.92,
+   "passed": 1,
+   "we_hit": 2,
+   "hit_us": 2,
+   "closest": 0.0,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_A16_s2": {
+   "car": "A",
+   "dist": 16,
+   "laps": [
+    18.32,
+    17.08,
+    17.0,
+    17.1
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.18,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.93,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.24,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B2_s2": {
+   "car": "B",
+   "dist": 2,
+   "laps": [
+    18.46,
+    17.04,
+    16.98,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.16,
+   "brake": 0,
+   "not_car_s": 0.0,
+   "solve_ms": 7.96,
+   "passed": 2,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.31,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B4_s2": {
+   "car": "B",
+   "dist": 4,
+   "laps": [
+    18.68,
+    16.98,
+    17.02,
+    17.04
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.1,
+   "brake": 12,
+   "not_car_s": 0.0,
+   "solve_ms": 6.56,
+   "passed": 2,
+   "we_hit": 2,
+   "hit_us": 1,
+   "closest": 0.0,
+   "passed_back": 1
+  },
+  "L_e1_w100_d0.8_B6_s2": {
+   "car": "B",
+   "dist": 6,
+   "laps": [
+    20.22,
+    17.16,
+    17.06,
+    17.02
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.19,
+   "brake": 18,
+   "not_car_s": 0.0,
+   "solve_ms": 6.25,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.16,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B9_s2": {
+   "car": "B",
+   "dist": 9,
+   "laps": [
+    19.1,
+    17.12,
+    17.04,
+    17.12
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.16,
+   "brake": 18,
+   "not_car_s": 0.0,
+   "solve_ms": 6.6,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.1,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B12_s2": {
+   "car": "B",
+   "dist": 12,
+   "laps": [
+    18.54,
+    17.14,
+    17.0,
+    17.02
+   ],
+   "wall_contacts": 1,
+   "wall_closest": 0.0,
+   "brake": 2,
+   "not_car_s": 0.0,
+   "solve_ms": 7.89,
+   "passed": 1,
+   "we_hit": 0,
+   "hit_us": 0,
+   "closest": 0.18,
+   "passed_back": 0
+  },
+  "L_e1_w100_d0.8_B16_s2": {
+   "car": "B",
+   "dist": 16,
+   "laps": [
+    18.2,
+    17.38,
+    17.04,
+    17.26
+   ],
+   "wall_contacts": 0,
+   "wall_closest": 0.06,
+   "brake": 10,
+   "not_car_s": 0.0,
+   "solve_ms": 7.94,
+   "passed": 1,
+   "we_hit": 1,
+   "hit_us": 0,
+   "closest": 0.0,
+   "passed_back": 0
+  }
+ }
+}
